@@ -1,5 +1,7 @@
 # PanelCompare MCP server
 
+![PanelCompare MCP server: SMM panel prices for AI assistants](assets/social-card.png)
+
 A remote [Model Context Protocol](https://modelcontextprotocol.io) server for **SMM panel prices, trust scores and
 uptime**. Ask an assistant "which panels sell TikTok views and at what price per 1,000?" and it answers from
 [PanelCompare](https://panelcompare.com)'s daily index instead of guessing: 170+ SMM panels tracked, the price lists of
