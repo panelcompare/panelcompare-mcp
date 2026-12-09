@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.panelcompare/panelcompare",
+  "description": "SMM panel prices, trust scores and uptime: who is cheapest for each social media service",
+  "title": "PanelCompare",
+  "version": "1.0.0",
+  "websiteUrl": "https://panelcompare.com/api-docs#mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://panelcompare.com/mcp"
+    }
+  ]
+}
