@@ -12,7 +12,7 @@ more than 100 of them read every day.
 | Endpoint | `https://panelcompare.com/mcp` |
 | Transport | Streamable HTTP (JSON-RPC 2.0, stateless) |
 | Auth | None. No key, no sign-up |
-| Access | Read-only. Six tools, no writes, no personal data |
+| Access | Read-only. Seven tools, no writes, no personal data |
 | Registry | [`com.panelcompare/panelcompare`](https://registry.modelcontextprotocol.io/v0/servers?search=panelcompare) in the official MCP Registry |
 | Data licence | CC BY 4.0. Please cite PanelCompare and keep the `url` fields |
 | Docs | https://panelcompare.com/api-docs#mcp |
@@ -30,6 +30,15 @@ Nothing to install: the server runs at panelcompare.com. This repository holds t
 | `get_price_index` | The latest daily index: median, quartiles and quotable range per 1,000 for every service, with panel counts | `platform` |
 | `list_services` | The canonical services tracked (about 180 across 43 platforms) with slugs, unit and reference price range | `platform` |
 | `market_stats` | Totals: panels listed and priced, platforms, services, listings, cheapest quotable rate | none |
+| `advertising_options` | For panel owners: the free listing, the paid sponsored row with its price and shortest term, which lists can be booked, eligibility, payment methods and measured outbound clicks. Read-only: it books nothing | `list`, `panel` |
+
+## For panel owners
+
+If you run an SMM panel and want buyers to find it, listing is free: [for panel owners](https://panelcompare.com/for-panels).
+The guide [how to get customers for an SMM panel](https://panelcompare.com/guides/how-to-get-customers-for-an-smm-panel)
+compares eight channels and shows where buyers click, from PanelCompare's own click log. The paid option is a labelled
+sponsored row; `advertising_options` and [/api/v1/advertising](https://panelcompare.com/api/v1/advertising) return its
+current terms. PanelCompare sells that row, so read the terms as an offer, not as advice.
 
 ## Set-up
 
