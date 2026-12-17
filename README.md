@@ -40,6 +40,11 @@ compares eight channels and shows where buyers click, from PanelCompare's own cl
 sponsored row; `advertising_options` and [/api/v1/advertising](https://panelcompare.com/api/v1/advertising) return its
 current terms. PanelCompare sells that row, so read the terms as an offer, not as advice.
 
+## Related repositories
+
+- [World census of SMM panels](https://github.com/panelcompare/smm-panel-census): 3,819 live panels by country, software and price level
+- [SMM panel API clients](https://github.com/panelcompare/smm-panel-api): Python, Node.js and PHP, with a mock server
+
 ## Set-up
 
 ### Claude Code
