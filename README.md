@@ -12,7 +12,7 @@ more than 100 of them read every day.
 | Endpoint | `https://panelcompare.com/mcp` |
 | Transport | Streamable HTTP (JSON-RPC 2.0, stateless) |
 | Auth | None. No key, no sign-up |
-| Access | Read-only. Seven tools, no writes, no personal data |
+| Access | Read-only. Nine tools, no writes, no personal data |
 | Registry | [`com.panelcompare/panelcompare`](https://registry.modelcontextprotocol.io/v0/servers?search=panelcompare) in the official MCP Registry |
 | Data licence | CC BY 4.0. Please cite PanelCompare and keep the `url` fields |
 | Docs | https://panelcompare.com/api-docs#mcp |
@@ -30,6 +30,8 @@ Nothing to install: the server runs at panelcompare.com. This repository holds t
 | `get_price_index` | The latest daily index: median, quartiles and quotable range per 1,000 for every service, with panel counts | `platform` |
 | `list_services` | The canonical services tracked (about 180 across 43 platforms) with slugs, unit and reference price range | `platform` |
 | `market_stats` | Totals: panels listed and priced, platforms, services, listings, cheapest quotable rate | none |
+| `world_census_stats` | Worldwide totals from the census of every SMM panel found on the public web: live, closed, by market, software, currency, payment method and language | none |
+| `find_any_panel` | One panel by its domain, or a search of the census by name, market or software. Covers thousands of panels that `search_panels` does not, closed ones included | `domain`, `query`, `country`, `software`, `status`, `limit` |
 | `advertising_options` | For panel owners: the free listing, the paid sponsored row with its price and shortest term, which lists can be booked, eligibility, payment methods and measured outbound clicks. Read-only: it books nothing | `list`, `panel` |
 
 ## For panel owners
